@@ -4,6 +4,10 @@ A public 100-day experiment running on a **2015 MacBook Pro (8GB RAM)**: shippin
 
 - **Live Dashboard:** https://xbtsc.com/100days?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2
 
+### Live Interactive Demos (Zero Login)
+- 🎄 **Sign the 2026 Builder Holiday Guestbook (`Kudos`, free ≤5 / $12.9 Team Pro)**: https://xbtsc.com/s/zp7a63?utm_source=github&utm_campaign=day3_interactive
+- 🎁 **Unwrap a 3D Holiday Gift Box (`Unwrap`, free / $7.9 Pro Keepsake)**: https://xbtsc.com/s/kwur0g?utm_source=github&utm_campaign=day3_interactive
+
 ## Shipped Micro-Tools
 | Tool | What It Does | Pricing | Try Live |
 | :--- | :--- | :--- | :--- |
@@ -11,6 +15,6 @@ A public 100-day experiment running on a **2015 MacBook Pro (8GB RAM)**: shippin
 | **Kudos** | 15-second holiday group card wall for teams & families | Free up to 5 signatures / Team Pro $12.9 | [Try Kudos](https://xbtsc.com/tools/xmas-group-card?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2) |
 | **All-Access Pass** | One-time Pro unlock across all suyue lab micro-tools | $19.9 one-time | [View Pass](https://xbtsc.com/pass?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2) |
 
-## Honest Day 2 Status
+## Honest Day 3 Status
 - **Spent:** ¥0 / ¥1,000
 - **Net Revenue:** $0 / $1,400 (Creem live checkout is connected; tracking early funnel clicks)
