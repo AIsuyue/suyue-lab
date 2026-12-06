@@ -11,6 +11,7 @@ A public 100-day experiment running on a **2015 MacBook Pro (8GB RAM)**: shippin
 ## Shipped Micro-Tools
 | Tool | What It Does | Pricing | Try Live |
 | :--- | :--- | :--- | :--- |
+| **OG Card Studio** | Zero-login HTML5 Canvas Open Graph card generator with live X, Discord & LinkedIn embed previews | Free / Pro $7.9 | [Try OG Card Studio](https://xbtsc.com/tools/og-card-studio?utm_source=github&utm_medium=repo&utm_campaign=og_card_studio) |
 | **Unwrap** | 3D animated Christmas gift reveal card with falling snow, confetti & shareable link | Free to create & share / Pro $7.9 | [Try Unwrap](https://xbtsc.com/tools/xmas-gift-reveal?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2) |
 | **Kudos** | 15-second holiday group card wall for teams & families | Free up to 5 signatures / Team Pro $12.9 | [Try Kudos](https://xbtsc.com/tools/xmas-group-card?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2) |
 | **All-Access Pass** | One-time Pro unlock across all suyue lab micro-tools | $19.9 one-time | [View Pass](https://xbtsc.com/pass?utm_source=github&utm_medium=repo&utm_campaign=day2_wave2) |
