@@ -29,7 +29,25 @@ A fast web alternative to **$25–$55/mo** proposal subscriptions (Qwilr / Bonsa
 
 ---
 
-## 2. 2026 Dev Wrapped (`dev-wrapped`) — Terminal Year-in-Code Card
+## 2. ChangeOrder (`change-order`) — Zero-Login Scope Creep & Add-On Sign-Off
+
+The mid-project companion to ScopeQuote: when a client asks for *"one quick thing before launch"*, send a zero-login change order link that shows the exact budget & business-day deadline delta side-by-side and captures a timestamped client approval.
+
+- **3 Ready-to-Edit Presets**: Quick Feature Add-on, Rush Deadline Expedite, API / Integration Scope Expansion
+- **Automatic Delta Math**: Original Project Baseline + New Scope Items → Revised Total & Revised Business-Day ETA in real time
+- **Client Sign-Off & Audit Lock (`/s/{id}`)**: Clients review and stamp `APPROVED` with zero login; Pro unlocks white-label removal, multi-milestone billing splits, tamper-evident UTC + payload hash sign-off lock, and clean `@media print` contract PDFs
+- **Transparent One-Time Pricing**: Free core tool; optional **$7.9 one-time** white-label Pro unlock (no monthly subscription, **0% transaction fee**)
+
+- **Launch Editor (zero signup):** https://xbtsc.com/tools/change-order?utm_source=github_repo&utm_medium=referral&utm_campaign=change-order
+- **Live Client View Example:** https://xbtsc.com/s/qdtl5r
+- **Templates & Guides:**
+  - [Freelance Change Order Template (Free Interactive Tool)](https://xbtsc.com/tools/change-order/freelance-change-order-template?utm_source=github_repo&utm_medium=referral&utm_campaign=change-order-pseo)
+  - [Scope Creep Agreement Tool for Solo Devs](https://xbtsc.com/tools/change-order/scope-creep-agreement-tool?utm_source=github_repo&utm_medium=referral&utm_campaign=change-order-pseo)
+  - [Software Change Request Form (Zero-Login Sign-Off)](https://xbtsc.com/tools/change-order/software-change-request-form?utm_source=github_repo&utm_medium=referral&utm_campaign=change-order-pseo)
+
+---
+
+## 3. 2026 Dev Wrapped (`dev-wrapped`) — Terminal Year-in-Code Card
 
 ![2026 Dev Wrapped — Terminal Report Card](assets/dev-wrapped.png)
 
@@ -46,6 +64,7 @@ Zero-login browser utility that turns any public GitHub handle into an interacti
 | Tool | What It Does | Pricing | Try Live |
 | :--- | :--- | :--- | :--- |
 | **ScopeQuote** | Zero-login interactive freelance proposal, Out-of-Scope SOW, live add-on calculator, sign-off seal & `@media print` PDF | Free / $7.9 one-time | [Try ScopeQuote](https://xbtsc.com/tools/scope-quote?utm_source=github_repo&utm_medium=referral&utm_campaign=scope-quote) |
+| **ChangeOrder** | Zero-login freelance scope-creep change order, automatic fee/ETA delta, timestamped client sign-off & `@media print` PDF | Free / $7.9 one-time | [Try ChangeOrder](https://xbtsc.com/tools/change-order?utm_source=github_repo&utm_medium=referral&utm_campaign=change-order) |
 | **2026 Dev Wrapped** | Zero-login Bloomberg-terminal-style GitHub year-in-code K-line card, `/s/{id}` share link & README embed | Free / $7.9 one-time | [Try Dev Wrapped](https://xbtsc.com/tools/dev-wrapped?utm_source=github_repo&utm_medium=referral&utm_campaign=dev-wrapped) |
 | **All-Access Pass** | One-time Pro unlock across all suyue lab micro-tools | $19.9 one-time | [View Pass](https://xbtsc.com/pass?utm_source=github_repo&utm_medium=referral&utm_campaign=suyue-lab) |
 
